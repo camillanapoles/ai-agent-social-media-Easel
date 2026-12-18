@@ -1,7 +1,7 @@
 {
   "watchdog": {
     "component": "watchdog",
-    "checked_at": "2026-12-18T11:57:53Z",
+    "checked_at": "2026-12-18T17:31:50Z",
     "results": [
       {
         "workflow": "crud-data.yml",
@@ -46,7 +46,7 @@
       "status_label": "success",
       "continuity": false,
       "next_issue": null,
-      "emitted_at": "2026-12-18T11:57:53Z"
+      "emitted_at": "2026-12-18T17:31:50Z"
     }
   },
   "gate": {
