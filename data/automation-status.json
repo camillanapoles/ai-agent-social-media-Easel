@@ -50,13 +50,13 @@
     }
   },
   "gate": {
-    "id": "gate-50396166058",
+    "id": "gate-50446293235",
     "message": "CI/CD com erro em: ci.yml",
     "attachments": [],
     "status": 2,
     "status_label": "blocked_cicd_failure",
     "continuity": true,
     "next_issue": null,
-    "emitted_at": "2026-12-18T21:53:52Z"
+    "emitted_at": "2026-12-19T05:00:21Z"
   }
 }
